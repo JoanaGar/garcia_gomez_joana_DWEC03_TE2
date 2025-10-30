@@ -1,0 +1,208 @@
+/* ----- Estilo general ----- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #7dc6e6;
+    color: #111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ----- Título principal ----- */
+.brand {
+    font-size: 5rem;
+    font-weight: 900;
+    color: #111;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* ----- Formularios ----- */
+.container.center {
+    text-align: center;
+}
+
+.card {
+    background: transparent;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+}
+
+.field input {
+    width: 60%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+}
+
+/* ----- Botones ----- */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn.primary {
+    background-color: #f47c32;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #c96114;
+}
+
+.btn.primary:hover {
+    background-color: #ff8f4d;
+    transform: translateY(-2px);
+}
+
+.btn.secondary {
+    background-color: #e0e0e0;
+    color: #111;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+/* ----- Pantalla de juego ----- */
+.topbar {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#game-area {
+    display: grid;
+    justify-content: center;
+    gap: 1rem;
+    perspective: 1000px;
+    margin-top: 1rem;
+}
+
+/* Niveles (grid responsive según dificultad) */
+.grid.cols-2 {
+    grid-template-columns: repeat(2, 120px);
+}
+.grid.cols-3 {
+    grid-template-columns: repeat(3, 120px);
+}
+.grid.cols-4 {
+    grid-template-columns: repeat(4, 120px);
+}
+
+/* ----- Cartas ----- */
+.card-tile {
+    width: 120px;
+    height: 120px;
+    perspective: 800px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.3s ease;
+    transform-style: preserve-3d;
+}
+
+/* ----- Efecto flip ----- */
+.card-tile .card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    backface-visibility: hidden;
+    transition: transform 0.6s ease;
+    top: 0;
+    left: 0;
+}
+
+/* Cara delantera */
+.card-front {
+    background-color: #5b9cb1;
+    color: #fff;
+    border: 2px solid #4a879c;
+}
+
+/* Cara trasera */
+.card-back {
+    background-color: #ffffff;
+    transform: rotateY(180deg);
+}
+
+/* Imagen dentro de la carta */
+.card-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* se adapta sin deformarse */
+    border-radius: 10px;      /* igual que la carta */
+}
+
+/* Efecto de giro */
+.card-tile.flipped .card-front {
+    transform: rotateY(180deg);
+}
+.card-tile.flipped .card-back {
+    transform: rotateY(0deg);
+}
+
+/* Acierto */
+.card-tile.matched .card-back {
+    background-color: #9ae17b;
+    transform: rotateY(0deg);
+}
+
+/* ----- Información de partida ----- */
+.game-meta {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    justify-content: space-around;
+}
+
+.spacer {
+    flex: 1;
+}
+
+/* ----- Resultado ----- */
+.result-card {
+    text-align: center;
+}
+
+.result-card .big {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.actions {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}

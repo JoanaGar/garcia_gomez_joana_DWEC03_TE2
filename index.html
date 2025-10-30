@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>MemoriX — Login</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+    <main class="container center">
+        <h1 class="brand">MemoriX</h1>
+
+        <section class="card login-card">
+        <h2>Iniciar sesión</h2>
+
+        <form id="login-form" novalidate>
+            <label class="field">
+            <span>Usuario</span>
+            <input type="text" id="login-user" name="user" required placeholder="Tu nombre de jugador" />
+            </label>
+
+            <label class="field">
+            <span>Contraseña</span>
+            <input type="password" id="login-pass" name="pass" required placeholder="Contraseña (alfanumérica)" />
+            </label>
+
+            <div id="login-error" class="error" hidden></div>
+
+            <div class="actions">
+            <button type="submit" class="btn primary">Entrar</button>
+            </div>
+        </form>
+        </section>
+    </main>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>

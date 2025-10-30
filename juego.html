@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>MemoriX — Juego</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="juego">
+    <header class="topbar">
+        <div class="container row space-between">
+            <div>
+                <h1 class="brand small">MemoriX</h1>
+                <div class="muted small">Encuentra todas las parejas de animales</div>
+            </div>
+            <div id="user-area" class="center-col">
+                <div id="player-display">Jugador</div>
+                <div class="muted small" id="level-display">Nivel</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="game-meta card row wrap gap" aria-live="polite">
+            <div><strong>Tiempo restante:</strong> <span id="timer">00:00</span></div>
+            <div><strong>Parejas encontradas:</strong> <span id="found">0</span></div>
+            <div><strong>Puntuación:</strong> <span id="score">0</span></div>
+
+            <div class="spacer"></div>
+        </section>
+
+        <section id="game-area-wrapper" class="card">
+            <h2 class="sr-only">Área de juego</h2>
+            <div id="game-area" class="grid" role="grid" aria-live="polite" tabindex="0">
+                <!-- Cartas dinámicas -->
+            </div>
+        </section>
+
+        <section>
+            <div class="controls">
+                <button id="restart-btn" class="btn secondary">Reiniciar</button>
+                <button id="give-up-btn" class="btn secondary">Rendirse</button>
+            </div>
+        </section>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>

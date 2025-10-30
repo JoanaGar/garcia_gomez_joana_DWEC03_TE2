@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>MemoriX — Resultado</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="resultado">
+    <main class="container center">
+        <section class="card result-card" aria-labelledby="result-title">
+            <h2 id="result-title">Resultado de la partida</h2>
+
+            <p id="result-outcome" class="big">—</p>
+
+            <h3 class="result-stats">
+                <p><strong>Jugador:</strong> <span id="res-player">--</span></p>
+                <p><strong>Resultado:</strong> <span id="res-outcome">--</span></p>
+                <p><strong>Puntuación:</strong> <span id="res-score">0</span></p>
+                <p><strong>Tiempo empleado:</strong> <span id="res-time">--:--</span></p>
+            </h3>
+
+            <div class="actions">
+                <button id="play-again" class="btn primary">Reiniciar (volver a Bienvenida)</button>
+                <button id="exit-btn" class="btn primary">Salir (Cerrar sesión)</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>

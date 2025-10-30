@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>MemoriX — Bienvenida</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="bienvenida">
+    <main class="container center">
+        <h1 class="brand">MemoriX</h1>
+
+        <section class="card">
+        <h2>¡Bienvenido a MemoriX!</h2>
+        <br>
+        <h3>Hola, <strong id="player-name"></strong> 👋</h3>
+        <br>
+
+        <div class="instructions">
+            <h3><strong>Instrucciones:</strong></h3>
+            
+            <p>Encuentra las parejas de cartas antes de que se acabe el tiempo.</p>
+            <p>Elige el nivel para ajustar la dificultad:</p>
+            <br>
+        </div>
+
+        <form id="level-form" class="level-form">
+            <div class="levels">
+            <label><input type="radio" name="level" value="principiante" checked /> Principiante</label>
+            <br>
+            <label><input type="radio" name="level" value="intermedio" /> Intermedio</label>
+            <br>
+            <label><input type="radio" name="level" value="avanzado" /> Avanzado</label>
+            </div>
+
+            <div class="actions">
+            <button type="submit" class="btn primary">Comenzar</button>
+            <button type="button" id="logout-btn" class="btn primary">Cerrar sesión</button>
+            </div>
+        </form>
+        </section>
+    </main>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>
